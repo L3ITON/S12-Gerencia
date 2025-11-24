@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Controles y Tratamiento de Riesgos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-controles">
+  <header class="main-header">
+    <div class="logo">
+      <i class="fa-solid fa-shield-halved"></i>
+      <span>Gestión de Riesgos TI</span>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Inicio</a>
+      <a href="concepto.html">Concepto</a>
+      <a href="clasificacion.html">Clasificación</a>
+      <a href="metodologias.html">Metodologías</a>
+      <a href="proceso.html">Proceso</a>
+      <a href="controles.html" class="active">Controles</a>
+      <a href="desafios.html">Desafíos</a>
+      <a href="conclusiones.html">Conclusiones</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <div class="subnav">
+    <a href="#evitar">Evitar</a>
+    <a href="#mitigar">Mitigar</a>
+    <a href="#transferir">Transferir</a>
+    <a href="#aceptar">Aceptar</a>
+  </div>
+
+  <main class="section fade-in">
+    <div class="section-header">
+      <h1><i class="fa-solid fa-gears"></i> Controles y estrategias de tratamiento de riesgos</h1>
+      <p>
+        El tratamiento de riesgos de TI puede agruparse en cuatro estrategias clásicas: evitar, mitigar,
+        transferir y aceptar (Castro Santana, 2024).
+      </p>
+    </div>
+
+    <section id="evitar" class="risk-block">
+      <h2>a) Evitar el riesgo</h2>
+      <p>
+        Consiste en eliminar la actividad que genera el riesgo, lo que ocurre cuando este es inaceptable y
+        no existen controles proporcionales para mitigarlo.
+      </p>
+    </section>
+
+    <section id="mitigar" class="risk-block">
+      <h2>b) Mitigar o reducir el riesgo</h2>
+      <p>
+        Implica aplicar controles técnicos y administrativos para disminuir la probabilidad de ocurrencia
+        o el impacto potencial. Entre los controles más comunes se encuentran:
+      </p>
+      <ul class="check-list">
+        <li>Políticas y procedimientos de seguridad de la información.</li>
+        <li>Controles de acceso y autenticación robusta.</li>
+        <li>Cifrado de datos en reposo y en tránsito.</li>
+        <li>Copias de seguridad y planes de recuperación ante desastres.</li>
+        <li>Segmentación de redes y endurecimiento de sistemas.</li>
+        <li>Capacitación continua del personal en ciberseguridad.</li>
+      </ul>
+    </section>
+
+    <section id="transferir" class="risk-block">
+      <h2>c) Transferir el riesgo</h2>
+      <p>
+        Supone trasladar parte del impacto financiero o de la responsabilidad a terceros mediante
+        seguros de ciberseguridad o acuerdos contractuales con proveedores. No elimina el riesgo, pero
+        permite compartir sus consecuencias económicas, algo especialmente relevante frente a incidentes
+        de alto impacto.
+      </p>
+    </section>
+
+    <section id="aceptar" class="risk-block">
+      <h2>d) Aceptar el riesgo</h2>
+      <p>
+        La organización asume el riesgo residual cuando considera que es compatible con su apetito y
+        tolerancia, o cuando el costo de mitigarlo supera el beneficio esperado.
+      </p>
+      <p>
+        La aceptación debe estar respaldada por análisis documentados y por la aprobación explícita de la
+        dirección, en línea con las recomendaciones de ISO 31000 e ISO/IEC 27005.
+      </p>
+      <img class="section-image"
+           src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=900&q=80"
+           alt="Decisiones sobre riesgos" />
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <p>Grupo 1 · Gerencia de la Tecnología de la Información · 2025</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

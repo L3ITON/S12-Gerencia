@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Clasificación de Riesgos Tecnológicos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-clasificacion">
+  <header class="main-header">
+    <div class="logo">
+      <i class="fa-solid fa-shield-halved"></i>
+      <span>Gestión de Riesgos TI</span>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Inicio</a>
+      <a href="concepto.html">Concepto</a>
+      <a href="clasificacion.html" class="active">Clasificación</a>
+      <a href="metodologias.html">Metodologías</a>
+      <a href="proceso.html">Proceso</a>
+      <a href="controles.html">Controles</a>
+      <a href="desafios.html">Desafíos</a>
+      <a href="conclusiones.html">Conclusiones</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <div class="subnav">
+    <a href="#operativos">Operativos</a>
+    <a href="#seguridad">Seguridad de la información</a>
+    <a href="#disponibilidad">Disponibilidad</a>
+    <a href="#cumplimiento">Cumplimiento</a>
+    <a href="#reputacionales">Reputacionales</a>
+    <a href="#terceros">Terceros y cadena de suministro</a>
+  </div>
+
+  <main class="section fade-in">
+    <div class="section-header">
+      <h1><i class="fa-solid fa-layer-group"></i> Clasificación de los riesgos tecnológicos</h1>
+      <p>
+        Basado en Minaya Macías et al. (2024), se adoptan seis categorías principales de riesgos de TI,
+        aplicables a organizaciones de distinto tamaño.
+      </p>
+    </div>
+
+    <section id="operativos" class="risk-block">
+      <h2>a) Riesgos operativos</h2>
+      <p>
+        Relacionados con fallos en procesos, personas o sistemas que impiden la ejecución eficiente de
+        las actividades diarias.
+      </p>
+      <p>
+        En estudios comparativos en facultades de contaduría y administración de universidades de Cuba,
+        Ecuador y México se evidenciaron carencias en la formalización de procesos y controles, lo que
+        incrementa la exposición a riesgos operativos en los sistemas de información (Ortiz Pérez et al., 2024).
+      </p>
+    </section>
+
+    <section id="seguridad" class="risk-block">
+      <h2>b) Riesgos de seguridad de la información</h2>
+      <p>
+        Incluyen incidentes que afectan la confidencialidad, integridad o disponibilidad de los datos,
+        como brechas de información, ransomware, robo de credenciales o manipulación de registros.
+      </p>
+      <p>
+        Diversos trabajos reportan un aumento de ataques sofisticados en organizaciones con niveles
+        incipientes de cultura de ciberseguridad y con implementación parcial de controles
+        (Sánchez-García et al., 2024).
+      </p>
+    </section>
+
+    <section id="disponibilidad" class="risk-block">
+      <h2>c) Riesgos de disponibilidad</h2>
+      <p>
+        Asociados a interrupciones en los servicios tecnológicos causadas por fallos de hardware,
+        cortes de energía, errores de configuración, incidentes físicos o ataques de denegación de servicio.
+      </p>
+      <p>
+        Estos riesgos son especialmente críticos en organizaciones que requieren servicios 24/7
+        (Sánchez-García et al., 2024).
+      </p>
+    </section>
+
+    <section id="cumplimiento" class="risk-block">
+      <h2>d) Riesgos de cumplimiento normativo</h2>
+      <p>
+        Surgen del incumplimiento de leyes, normas y regulaciones, por ejemplo en protección de datos
+        personales, ciberseguridad o transparencia.
+      </p>
+      <p>
+        En Ecuador se ha observado que las nuevas exigencias en materia de seguridad y privacidad de datos
+        obligan a adoptar prácticas formales de gestión de riesgos como evidencia de diligencia debida
+        (Rivas Yagual, 2022).
+      </p>
+    </section>
+
+    <section id="reputacionales" class="risk-block">
+      <h2>e) Riesgos reputacionales</h2>
+      <p>
+        Aparecen cuando un incidente tecnológico se hace público y afecta la confianza de usuarios,
+        clientes, estudiantes o ciudadanos.
+      </p>
+      <p>
+        Un ataque de ransomware o una filtración de datos en una universidad puede perjudicar la
+        percepción de la comunidad respecto a la fiabilidad institucional, incluso si las afectaciones
+        técnicas se controlan en un periodo relativamente corto (Flores Cedeño & López Paz, 2024).
+      </p>
+    </section>
+
+    <section id="terceros" class="risk-block">
+      <h2>f) Riesgos de terceros y de la cadena de suministro digital</h2>
+      <p>
+        Vinculados a servicios prestados por proveedores de TI, operadores de nube, empresas de
+        telecomunicaciones y socios que gestionan datos o servicios críticos.
+      </p>
+      <p>
+        Investigaciones sobre gobernanza y auditoría informática resaltan que la falta de alineación entre
+        la gestión de riesgos interna y los acuerdos con terceros genera brechas en la continuidad de
+        servicio y en la seguridad de la información (Minaya Macías et al., 2024).
+      </p>
+      <img class="section-image"
+           src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=80"
+           alt="Trabajo colaborativo con proveedores" />
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <p>Grupo 1 · Gerencia de la Tecnología de la Información · 2025</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
